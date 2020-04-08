@@ -1,6 +1,3 @@
-
-## Create Operations
-
 > insertOne() and insertMany() returns objectIds as output after saving the documents but insert() doest not gives objectIds as output.
 ```js
 db.hobbies.insertMany([{_id:"sports", name:"sports"}, {_id:"cooking", name:"cooking"}, {_id:"car", name:"car"}]);
