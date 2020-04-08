@@ -70,7 +70,6 @@ Therefore, if a transaction fails then the whole transaction is rollback.
 
 But this atomicity is not guaranted in "insertMany()". atomicity is guaranted with only one document not with arrays of documents.
 
------------------------------------------------------------------------------------------------------------------------------------
-
-
 ```   
+
+![](images/create_summary.png)
