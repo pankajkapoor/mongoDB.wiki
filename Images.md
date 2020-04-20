@@ -73,3 +73,50 @@
 # Geospatial Summary
 [[https://github.com/pankajkapoor/mongoDB/blob/master/images/geo_summary.png]]
 
+# What is Aggregation
+[[https://github.com/pankajkapoor/mongoDB/blob/master/images/aggregation.png]]
+
+# Group vs Project
+[[https://github.com/pankajkapoor/mongoDB/blob/master/images/group.png]]
+
+# Index Query Planning
+[[https://github.com/pankajkapoor/mongoDB/blob/master/images/aggregation_summary.png]]
+
+# Numbers (Integers,Longs,Doubles)
+[[https://github.com/pankajkapoor/mongoDB/blob/master/images/numbers.png]]
+
+# Security Checklist
+[[https://github.com/pankajkapoor/mongoDB/blob/master/images/security.png]]
+
+# Role Based Access Control
+[[https://github.com/pankajkapoor/mongoDB/blob/master/images/roles.png]]
+
+# Why Roles
+[[https://github.com/pankajkapoor/mongoDB/blob/master/images/roles1.png]]
+
+# Built-in Roles
+[[https://github.com/pankajkapoor/mongoDB/blob/master/images/roles2.png]]
+
+# Role Summary
+[[https://github.com/pankajkapoor/mongoDB/blob/master/images/role_summary.png]]
+
+# Performance
+[[https://github.com/pankajkapoor/mongoDB/blob/master/images/perormance.png]]
+
+# How Sharding Works
+[[https://github.com/pankajkapoor/mongoDB/blob/master/images/sharding.png]]
+
+# Queries & Sharding
+[[https://github.com/pankajkapoor/mongoDB/blob/master/images/sharding1.png]]
+
+# Deployment
+[[https://github.com/pankajkapoor/mongoDB/blob/master/images/deploy.png]]
+
+# Performance Summary
+[[https://github.com/pankajkapoor/mongoDB/blob/master/images/perormance_summary.png]]
+
+# Stitch
+[[https://github.com/pankajkapoor/mongoDB/blob/master/images/stitch.png]]
+
+# Serverless
+[[https://github.com/pankajkapoor/mongoDB/blob/master/images/serverless.png]]
