@@ -79,7 +79,7 @@
 # Group vs Project
 [[https://github.com/pankajkapoor/mongoDB/blob/master/images/group.png]]
 
-# Index Query Planning
+# Aggregation Summary
 [[https://github.com/pankajkapoor/mongoDB/blob/master/images/aggregation_summary.png]]
 
 # Numbers (Integers,Longs,Doubles)
@@ -101,7 +101,7 @@
 [[https://github.com/pankajkapoor/mongoDB/blob/master/images/role_summary.png]]
 
 # Performance
-[[https://github.com/pankajkapoor/mongoDB/blob/master/images/perormance.png]]
+[[https://github.com/pankajkapoor/mongoDB/blob/master/images/performance.png]]
 
 # How Sharding Works
 [[https://github.com/pankajkapoor/mongoDB/blob/master/images/sharding.png]]
@@ -113,7 +113,7 @@
 [[https://github.com/pankajkapoor/mongoDB/blob/master/images/deploy.png]]
 
 # Performance Summary
-[[https://github.com/pankajkapoor/mongoDB/blob/master/images/perormance_summary.png]]
+[[https://github.com/pankajkapoor/mongoDB/blob/master/images/performance_summary.png]]
 
 # Stitch
 [[https://github.com/pankajkapoor/mongoDB/blob/master/images/stitch.png]]
