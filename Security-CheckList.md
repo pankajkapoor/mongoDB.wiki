@@ -1,9 +1,8 @@
-```html
-===========================================> SECURITY CHECKLIST<==============================================
 
     Authentication &             Transport Encryption                    Encryption at Reset
      Authorization 
 
+```html
 1) Authentication & Authorization
 
      --------------------------> Role Based Access Control <--------------------------------------------
@@ -19,7 +18,7 @@
 
     use admin;
     db.auth('ankur', 'ankur');
-
+```
      ----------------------------------> Built-in Roles <------------------------------------------------
 
         Database Users              Database admin              All Database roles
@@ -40,5 +39,3 @@
     db.updateUser("krishna", {roles: ["readWrite", {role: "readWrite", db: "blog"}]});
 
 
-
-```
