@@ -472,3 +472,16 @@ db.persons.aggregate([{
 
 # TO ADD TO A NEW COLLECTION
 > use {$out: "transformedPersons"} as a stage and this will store data coming from the previous stage to the "transformedPersons" collection
+
+
+# MongoDB's $in clause guarantee order
+```js
+const order = [ "David", "Charlie", "Tess" ];
+const query = [
+             {$match: {name: {$in: order}}},
+             {$addFields: {"__order": {$indexOfArray: [order, "$name" ]}}},
+             {$sort: {"__order": 1}}
+            ];
+
+var result = db.users.aggregate(query);
+
